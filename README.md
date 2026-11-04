@@ -67,7 +67,7 @@ This project was created to practice:
 * Add more EDA
 * Create a Streamlit dashboard
 * Add department-wise performance charts
-* Add city-wise performance analysis
+* Add city-wise performances analysis
 
 
 ## 👨‍💻 Author
