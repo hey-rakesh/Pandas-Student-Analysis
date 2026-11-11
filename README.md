@@ -14,7 +14,7 @@ This project demonstrates practical Pandas operations such as filtering, groupin
 * 📌 Filter students based on marks
 * 📌 Count placed and non-placed students
 * 📌 Analyze department and city-wise data
-* 📌 Practice Pandas DataFrame operations
+* 📌 Practice Pandas DataFrame operation
 
 ## 🛠️ Technologies Used
 
