@@ -22,7 +22,7 @@ This project demonstrates practical Pandas operations such as filtering, groupin
 * **Pandas**
 * **VS Code**
 
-## 📁 Project Structure
+## 📁 Project Structures
 
 ```text
 Pandas-Student-Analysis/
